@@ -1,0 +1,43 @@
+{% extends 'dummy.html' %}
+
+{% block title %}
+    <title>Home Page</title>
+
+{% endblock %}
+
+
+{% block block-body %}
+<center>
+    <i>
+    <div id="history">
+        <table  class="table table-bordered border-danger" style="margin-top: 130px;">
+        <thead>
+            <tr class="table-danger">
+                <th>username</th>
+                <th>city</th>
+                <th>temperature</th>
+                <th>humidity</th>
+                <th>weather</th>
+                <th>speed</th>
+                <th>timestamp</th>
+            </tr>
+        </thead>  
+        <tbody>
+            {% for obj in LWO %}
+                <tr>
+                    <td>{{obj.username}}</td>
+                    <td>{{obj.city}}</td>
+                    <td>{{obj.temperature}} C° </td>
+                    <td>{{obj.humidity}} %</td>
+                    <td>{{obj.weather}} </td>
+                    <td>{{obj.speed}} (m/s)</td>
+                    <td>{{obj.timestamp}}</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    </i>
+</center>
+
+{% endblock %}

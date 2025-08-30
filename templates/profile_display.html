@@ -1,0 +1,32 @@
+{% extends 'dummy.html' %}
+    {% block title %}
+    <title>profile_display</title>
+    {% endblock %}
+
+{% block block-body %}
+<center>
+    <i class="content">
+        
+        <!-- <h3 class="text-primary mt-4">profile Details</h3>
+        <h4>UserName is {{UO.username}}</h4>
+        <h4>Email is {{UO.email}}</h4>
+        <h4>Address of the User is {{PO.address}}</h4>
+        <h4>Profile Picture of User is</h4>
+        <img src="{{PO.profile_pic.url}}" alt="No Image" style="width: 250px; height: 250px;"> -->
+        <div class="card" style="width: 18rem; margin-top: 100px; "  >
+        <img src="{{PO.profile_pic.url}}" class="card-img-top" style="width: 250px; height: 250px;align-self:center;" alt="weather-tracking">
+        <div class="card-header bg-danger text-white">
+            Profile Details
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">👤 {{UO.username}}</h5>
+        </div>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Email</strong> {{UO.email}}</li>
+            <li class="list-group-item"><strong>Address</strong> {{PO.address}}</li>
+        </ul>
+    </div>
+    </i>
+</center>
+{% endblock %}
+    

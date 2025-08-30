@@ -1,0 +1,30 @@
+{% extends 'dummy.html' %}
+
+{% block title %}
+<title>verify_otp</title>
+{% endblock %}
+
+{% block block-body %}
+
+<center>
+    <div class="card" id="verify_otp">
+        <center class="mt-5">
+            <i>
+                <h3 class="text-primary">verify OTP</h3>
+                <form  method="POST" class="mt-4">
+                    {% csrf_token %}
+                    <label for="otp">Enter OTP:</label>
+                    <input type="text" class="inputs" name="otp" id="otp" placeholder="Enter OTP" required>
+                    <br>
+                    <br>
+                    <label for="set_password">Set New Password:</label>
+                    <input type="password" class="inputs" name="set_password" id="set_password" placeholder="Enter New Password " required >
+                    <br>
+                    <br>
+                    <input type="submit" value="Verify & Set Password" class="btn btn-primary">
+                </form>
+            </i>
+        </center>
+    </div>
+</center>
+{% endblock %}

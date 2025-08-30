@@ -1,0 +1,89 @@
+/* Container */
+.container {
+  margin-top: 80px;
+}
+
+/* Search Form */
+.search-form {
+  display: flex;
+  justify-content: center;
+}
+
+.search-box {
+  max-width: 400px;
+  margin: auto;
+}
+
+.search-box input {
+  border-radius: 8px 0 0 8px;
+}
+
+.search-box button {
+  border-radius: 0 8px 8px 0;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #0056b3;
+}
+
+/* Error Box */
+.error-box {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* Weather Card */
+.weather-card {
+  width: 22rem;
+  margin: auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Intro Section */
+.intro-section {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.searchhead {
+  color: #ff4444;
+  font-size: 18px;
+}
+/* Wrapper with default background */
+#weather-wrapper {
+  min-height: 100vh;
+  background: url("../images/default_bg.jpg") no-repeat center center/cover;
+  transition: background 0.8s ease-in-out;
+}
+
+/* Different backgrounds */
+.sunny-bg {
+  background: url("../images/sunny_bg.jpg") no-repeat center center/cover !important;
+}
+
+.rainy-bg {
+  background: url("../images/rainy_bg.jpg") no-repeat center center/cover !important;
+}
+
+.snowy-bg {
+  background: url("../images/snowy_bg.jpg") no-repeat center center/cover !important;
+}
+
+.cloudy-bg {
+  background: url("../images/cloudy_bg.jpg") no-repeat center center/cover !important;
+}
+.search-form input.form-control {
+  border-radius: 8px;
+}
+
+.search-form button.btn {
+  border-radius: 8px;
+  min-width: 100px;
+}

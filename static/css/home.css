@@ -1,0 +1,200 @@
+/* 🌦️ Global Styles */
+
+body {
+    background-image: url("../images/weather.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* 🌦️ Card-like Containers (Login, Register, etc.) */
+#registration,
+#login,
+#changepassword,
+#verify_otp,
+#forget_password_otp,
+#history {
+    margin: auto;
+    margin-top: 120px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.1); /* glassmorphism effect */
+    backdrop-filter: blur(8px);
+    color: #fff;
+}
+
+/* Different sizes for each form */
+#registration {
+    width: 450px;
+    height: auto;
+}
+#login {
+    width: 400px;
+    height: auto;
+}
+#changepassword {
+    width: 400px;
+    height: auto;
+}
+#verify_otp {
+    width: 370px;
+    height: auto;
+}
+#forget_password_otp {
+    width: 400px;
+    height: auto;
+}
+#history {
+    width: 90%;
+    max-width: 800px;
+}
+
+/* 🌦️ Text Styling */
+label {
+    color: #f1f1f1;
+    font-weight: 500;
+}
+
+.content {
+    color: #fff;
+    text-shadow: 0px 2px 6px rgba(0, 0, 0, 0.6);
+    font-size: 1.1rem;
+}
+
+.searchhead {
+    color: rgb(255, 87, 51);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#searchcontent {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+#city {
+    color: #0a117e;
+    font-weight: bold;
+}
+
+.text-primary {
+    text-shadow: 0px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* 🌦️ Inputs */
+.inputs, 
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.inputs:focus {
+    border: 2px solid #007bff;
+    box-shadow: 0px 0px 10px rgba(0, 123, 255, 0.5);
+}
+
+/* 🌦️ Buttons */
+button, .btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(135deg, #0056b3, #0099cc);
+    transform: scale(1.05);
+}
+
+/* 🌦️ Responsive Design */
+@media (max-width: 768px) {
+    #registration, #login, #changepassword, 
+    #verify_otp, #forget_password_otp, #history {
+        width: 90%;
+        margin-top: 80px;
+    }
+
+    body {
+        background-position: center;
+    }
+}
+/* Home page container */
+.home-container {
+  margin-top: 100px;
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Welcome box */
+.welcome-box {
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  padding: 30px 20px;
+  display: inline-block;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Headings */
+.welcome-box h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Text */
+.welcome-box p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Features list */
+.features {
+  text-align: left;
+  margin: 15px auto;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Call-to-action button */
+.cta-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2196f3, #21cbf3);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.cta-btn:hover {
+  background: linear-gradient(135deg, #1976d2, #00bcd4);
+  transform: scale(1.05);
+}
+/* Glass Effect Navbar */
+
+.custom-footer {
+  background-color: #87CEFA;  ;  /* black background */
+  color: #000000;            /* white text */
+  text-align: center;
+  padding: 15px 0;
+}

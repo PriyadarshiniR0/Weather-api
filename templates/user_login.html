@@ -1,0 +1,33 @@
+{% extends 'dummy.html' %}
+
+{% block title %}
+<title>login</title>
+{% endblock %}
+
+{% block block-body %}
+
+<center>
+    <div class="card" id="login">
+        <center class="mt-5">
+            <i>
+                <h3 class="text-primary">User Login Page</h3>
+                <form  method="POST" class="mt-4">
+                    {% csrf_token %}
+                    <label for="username">Username:</label>
+                    <input type="text" class="inputs" name="username" id="username" placeholder="Enter Username" required>
+                    <br>
+                    <br>
+                    <label for="password">password:</label>
+                    <input type="password" class="inputs" name="password" id="password" placeholder="Enter Password" required>
+                    <br>
+                    <br>
+                    <input type="submit" value="User Login" class="btn btn-primary">
+                    <br>
+                    <br>
+                    <a href="{% url 'forget_password_otp' %}">Forgotten Your password?</a>
+                </form>
+            </i>
+        </center>
+    </div>
+</center>
+{% endblock %}

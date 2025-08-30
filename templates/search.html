@@ -1,0 +1,80 @@
+{% extends 'dummy.html' %}
+
+{% block title %}
+<title>Search Weather</title>
+{% endblock %}
+
+{% block block-body %}
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/search.css' %}">
+<script src="{% static 'js/search.js' %}"></script>
+
+<!-- Wrapper for dynamic background -->
+ 
+<div id="weather-wrapper" style="padding-top: 100px;">
+  <div class="container text-center">
+
+    <!-- Search Form -->
+    <form method="POST" class="mb-4 search-form">
+      {% csrf_token %}
+      <div class="d-flex justify-content-center align-items-center search-box">
+        <input type="text" id="city" class="form-control me-2" name="city" placeholder="Enter the City" required>
+        <button type="submit" class="btn btn-primary">🔍 Search</button>
+      </div>
+    </form>
+
+    <!-- Error Message -->
+    {% if error %}
+      <div class="alert alert-danger error-box">
+        {{ error }}
+      </div>
+    {% endif %}
+
+    <!-- Weather Data -->
+    {% if obj %}
+      <div class="card weather-card shadow-lg">
+        <img src="{% static 'images/historical_wather_card.jpg' %}" class="card-img-top" alt="weather-tracking">
+
+        <div class="card-header bg-primary text-white">
+          🌦 Weather Details
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">👤 {{ obj.username }}</h5>
+        </div>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">🌆 <strong>City:</strong> {{ obj.city }}</li>
+          <li class="list-group-item">🌡 <strong>Temperature:</strong> {{ obj.temperature }} °C</li>
+          <li class="list-group-item">💧 <strong>Humidity:</strong> {{ obj.humidity }} %</li>
+          <li class="list-group-item">🌤 <strong>Feels Like:</strong> {{ obj.weather }} °C</li>
+          <li class="list-group-item">💨 <strong>Wind Speed:</strong> {{ obj.speed }} m/s</li>
+          <li class="list-group-item">⏰ <strong>Time:</strong> {{ obj.timestamp }}</li>
+        </ul>
+      </div>
+
+      <!-- Hidden weather type for JS -->
+      <span id="weather-type" data-weather="{{ obj.weather }}"></span>
+
+    {% else %}
+      <!-- Intro Section -->
+      <div id="searchcontent" class="intro-section">
+        <p><strong class="searchhead">Welcome to SkyCast – Your personal weather companion</strong></p>
+        <p>Get real-time weather updates for any city in the world. Just type the name and we’ll bring you the latest temperature, humidity, wind speed, and more.</p>
+        <p><strong class="searchhead">How to use:</strong></p>
+        <ul class="text-start">
+          <li>Enter a city name in the search box.</li>
+          <li>Click Search to fetch weather data instantly.</li>
+          <li>Works for cities worldwide – try “Chennai”, “New York”, or “Tokyo”.</li>
+          <li>Data powered by OpenWeather API.</li>
+        </ul>
+        <p><strong class="searchhead">Example Cities:</strong></p>
+        <p>• Sunny: Dubai, Los Angeles, Sydney<br>
+           • Rainy: London, Singapore, Mawsynram<br>
+           • Snowy: Moscow, Zurich, Reykjavik</p>
+        <p><strong class="searchhead">Tip:</strong> Bookmark this page for quick weather checks before travel or outdoor plans.</p>
+        <p><em>No city selected yet. Start by entering a city name above and get accurate weather details in seconds!</em></p>
+      </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'dummy.html' %}
+{% block title %}
+<title>registration</title>
+{% endblock %}
+
+{% block block-body %}
+<center>
+    <div class="card" id="registration">
+        <center>
+            
+                <h3 class="text-primary mt-4"><i>Registration</i></h3>
+                <form action="" method="POST" enctype="multipart/form-data" class="mt-4">
+                    {% csrf_token %}
+                    <i class="text-secondary">
+                        {{uf.as_p}}
+                        {{pf.as_p}}
+                        <input type="submit" value="Registration" class="btn btn-primary mt-3">
+                        <br>
+                    </i>
+                </form>
+        </center>
+    </div>
+</center>
+
+{% endblock %}
